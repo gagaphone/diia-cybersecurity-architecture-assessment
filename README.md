@@ -36,9 +36,3 @@ The architecture diagrams and data flows are analytical models. Exact production
 
 The assessment does not claim that the identified threat scenarios have occurred or that production vulnerabilities have been confirmed.
 
-## Suggested next improvements
-
-- Add a dedicated SVG version of the multi-level data-flow diagrams from the report.
-- Add a downloadable machine-readable risk register (CSV).
-- Add evidence-status fields after technical validation with system owners.
-- Add a version history and change log as the assessment evolves.
