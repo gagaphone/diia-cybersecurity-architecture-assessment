@@ -42,33 +42,6 @@ The architecture diagrams and data flows are analytical models. Exact production
 
 The assessment does not claim that the identified threat scenarios have occurred or that production vulnerabilities have been confirmed.
 
-## Run locally
-
-No build tools or package installation are required.
-
-1. Download or clone this repository.
-2. Open `index.html` in a modern browser.
-3. For a local web-server preview, run `python -m http.server 8000` from the repository folder and visit `http://localhost:8000`.
-
-## Publish with GitHub Pages
-
-1. Create a new repository on GitHub. A suggested name is `diia-cybersecurity-architecture-assessment`.
-2. Keep the repository public if you want a public portfolio page.
-3. Upload the contents of this folder to the repository root (not the ZIP file itself).
-4. Open **Settings → Pages**.
-5. Under **Build and deployment**, choose **Deploy from a branch**.
-6. Select branch **main** and folder **/(root)**, then save.
-7. Wait for the Pages deployment to finish. GitHub will display the published URL in the Pages settings.
-8. Open the URL and check the navigation, risk filter and both PDF links.
-
-Detailed instructions are in [`docs/github-publishing-guide.md`](docs/github-publishing-guide.md).
-
-## Suggested repository description
-
-`Conceptual cybersecurity architecture assessment of Ukraine’s Diia ecosystem: trust boundaries, data flows, STRIDE threat modeling, risk register and security roadmap.`
-
-Suggested topics: `cybersecurity`, `threat-modeling`, `stride`, `security-architecture`, `risk-assessment`, `digital-government`, `diia`, `grc`, `nist-csf`.
-
 ## Sources and attribution
 
 The two PDFs in `source-materials/` are the primary project materials. The website is a structured presentation of selected findings and does not replace the full report. Refer to the report’s Appendix D for its research references.
