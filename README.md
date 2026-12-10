@@ -33,12 +33,6 @@ The architecture diagrams and data flows are analytical models. Exact production
 
 The assessment does not claim that the identified threat scenarios have occurred or that production vulnerabilities have been confirmed.
 
-## Sources and attribution
-
-The two PDFs in `source-materials/` are the primary project materials. The website is a structured presentation of selected findings and does not replace the full report. Refer to the report’s Appendix D for its research references.
-
-Before public release, confirm that you have the right to redistribute all included source documents and any third-party graphics or trademarks. No separate open-source license is included. Add a license only after deciding what reuse permissions you want to grant.
-
 ## Suggested next improvements
 
 - Add a dedicated SVG version of the multi-level data-flow diagrams from the report.
