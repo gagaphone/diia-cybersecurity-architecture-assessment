@@ -1,0 +1,12 @@
+PROJECT FILES
+-------------
+index.html                                  Main responsive website
+styles.css                                  Visual design and responsive layout
+script.js                                   Navigation and risk filtering
+README.md                                   GitHub project overview
+CITATION.cff                                Citation metadata
+.gitignore                                  Common local/temporary exclusions
+docs/assessment-notes.md                    Detailed assessment documentation
+docs/github-publishing-guide.md             Step-by-step GitHub Pages guide
+source-materials/diia-security-architecture-assessment.pdf
+source-materials/diia-cybersecurity-assessment-presentation.pdf

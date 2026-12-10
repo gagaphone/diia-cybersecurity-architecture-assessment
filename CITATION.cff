@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use or cite this project, please cite the assessment author and version."
+title: "Cybersecurity Architecture Assessment of Ukraine's Diia Ecosystem"
+authors:
+  - family-names: Galanets
+    given-names: Olga
+version: "01"
+date-released: 2026-12-06
+type: report
+abstract: "Conceptual cybersecurity architecture assessment of Ukraine's Diia digital-government ecosystem, including trust-boundary mapping, data-flow analysis, STRIDE threat modeling, qualitative risk assessment and a twelve-month security control roadmap."
