@@ -14,8 +14,9 @@ A portfolio project presenting a conceptual cybersecurity architecture assessmen
 - `script.js` — mobile navigation and risk-register filtering.
 - `docs/assessment-notes.md` — methodology, assumptions, risk-scoring notes and validation evidence.
 - `Data_Flow_Diagrams/Level_0.svg`
-- `Data_Flow_Diagrams/Level_1.svg` 
-
+- `Data_Flow_Diagrams/Level_1.svg`
+- `Risk_Register/Risk_Register.csv`
+  
 ## Key assessment outputs
 
 | Area | Result |
