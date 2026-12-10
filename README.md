@@ -13,7 +13,6 @@ A portfolio project presenting a conceptual cybersecurity architecture assessmen
 - `styles.css` — layout, typography, responsive styling and diagrams.
 - `script.js` — mobile navigation and risk-register filtering.
 - `docs/assessment-notes.md` — methodology, assumptions, risk-scoring notes and validation evidence.
-- `source-materials/` — the two original PDF documents supplied for this project.
 
 ## Key assessment outputs
 
