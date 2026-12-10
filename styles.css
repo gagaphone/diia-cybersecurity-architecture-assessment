@@ -1,4 +1,131 @@
-
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+67
+68
+69
+70
+71
+72
+73
+74
+75
+76
+77
+78
+79
+80
+81
+82
+83
+84
+85
+86
+87
+88
+89
+90
+91
+92
+93
+94
+95
+96
+97
+98
+99
+100
+101
+102
+103
+104
+105
+106
+107
+108
+109
+110
+111
+112
+113
+114
+115
+116
+117
+118
+119
+120
+121
+122
+123
+124
+125
+126
+127
+128
 /* Responsive design system for the Digital Public Infrastructure assessment */
 :root{--ink:#111b2a;--navy:#101b2b;--blue:#8eb8ff;--line:#dce1e8;--muted:#667386;--font:'DM Sans',sans-serif;--display:'Manrope',sans-serif;--mono:'DM Mono',monospace}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;color:var(--ink);font:15px/1.65 var(--font)}a{color:inherit}a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #78a9e8;outline-offset:3px}.skip-link{position:absolute;left:-999px;top:8px;background:white;padding:10px;z-index:99}.skip-link:focus{left:8px}
@@ -12,3 +139,118 @@
 @media(max-width:820px){.site-header{height:66px}.menu-toggle{display:block}.primary-nav{display:none;position:absolute;top:65px;left:0;right:0;background:white;border-bottom:1px solid var(--line);padding:18px 22px;flex-direction:column;gap:14px;box-shadow:0 12px 25px #17263b12}.primary-nav.open{display:flex}.primary-nav a{font-size:13px}.hero{padding-top:48px}.hero-grid{grid-template-columns:1fr;gap:35px}.hero-visual{height:320px;max-width:550px;width:100%;margin:auto}.heading{grid-template-columns:1fr;gap:15px}.stats{grid-template-columns:repeat(2,1fr)}.callout{grid-template-columns:1fr;gap:8px}.cards.three{grid-template-columns:repeat(2,1fr)}.cards.two{grid-template-columns:1fr}.boundary-grid{grid-template-columns:1fr 1fr}.flow{grid-template-columns:1fr;gap:5px}.flow i{transform:rotate(90deg);text-align:center}.flow>div{min-height:65px}.flow b{margin-top:4px}.kpis{grid-template-columns:repeat(2,1fr)}.roadmap article{grid-template-columns:1fr;gap:7px}.site-footer{grid-template-column
 @media(max-width:520px){.brand{font-size:9px}.hero h1{font-size:40px}.hero-visual{height:290px}.node{width:105px;padding:10px}.n1{left:1%}.n2{left:36%}.n3{right:0}.n4{left:33%}.orbit-one{width:245px;height:245px}.orbit-two{width:175px;height:175px}.section{padding-top:65px;padding-bottom:65px}.cards.three{grid-template-columns:1fr}.boundary-grid{grid-template-columns:1fr}.classification p{grid-template-columns:1fr;gap:4px}.classification small{grid-column:1}.priority article{grid-template-columns:1fr;gap:5px}.source-list{columns:1}.risk-toolbar{flex-wrap:wrap}.risk-toolbar span{width:100%;margin-left:0}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+/* =========================================================
+   ADDITIONS & LAYOUT FIXES FOR THE EXPANDED GOVERNANCE SITE
+   This section is intentionally appended to the original CSS.
+   ========================================================= */
+
+/* Consistent document sizing and readable long-form content */
+html {
+  width: 100%;
+  overflow-x: hidden;
+  scroll-padding-top: 90px;
+}
+body {
+  min-width: 320px;
+  overflow-x: hidden;
+  background: #fff;
+}
+img, svg, video, iframe {
+  max-width: 100%;
+}
+main {
+  display: block;
+}
+section[id] {
+  scroll-margin-top: 88px;
+}
+p, li, td, th {
+  overflow-wrap: anywhere;
+}
+.section > * {
+  min-width: 0;
+}
+.section > .heading,
+.section > .callout,
+.section > .cards,
+.section > .table-wrap,
+.section > .gov-stack,
+.section > .flow,
+.section > .classification,
+.section > .priority,
+.section > .roadmap,
+.section > .kpis,
+.section > .sources,
+.section > .footnote,
+.section > .subheading {
+  width: 100%;
+}
+
+/* Expanded EUDI credential flow */
+.wallet-flow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 10px;
+  align-items: stretch;
+}
+.wallet-flow > div {
+  min-width: 0;
+  min-height: 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: #f1f4f8;
+  border: 1px solid #dfe6ef;
+  border-radius: 8px;
+  padding: 17px 14px;
+  color: #6886aa;
+  font: 9px var(--mono);
+  letter-spacing: .08em;
+}
+.wallet-flow > div b {
+  color: #17263a;
+  font: 700 13px var(--display);
+  letter-spacing: 0;
+  margin-top: 10px;
+}
+.wallet-flow > div small {
+  color: #748296;
+  font: 10px/1.6 var(--font);
+  letter-spacing: 0;
+  margin-top: 5px;
+}
+.wallet-flow > i {
+  align-self: center;
+  color: #8da3bd;
+  font-size: 19px;
+  font-style: normal;
+}
+
+/* Cards and text blocks: prevent grid overflow */
+.cards {
+  grid-template-columns: minmax(0, 1fr);
+  align-items: stretch;
+}
+.cards.two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.cards.three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.cards > *,
+.stats > *,
+.kpis > *,
+.boundary-grid > *,
+.gov-stack > article > div {
+  min-width: 0;
+}
+.info, .resource {
+  min-width: 0;
+  height: 100%;
+}
+.info p, .resource p {
+  overflow-wrap: anywhere;
+}
+.info ul {
+  margin-bottom: 0;
