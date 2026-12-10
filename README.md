@@ -7,14 +7,6 @@ A portfolio project presenting a conceptual cybersecurity architecture assessmen
 **Assessment version:** 01  
 **Assessment date:** 06 December 2026
 
-## Live project
-
-After enabling GitHub Pages, the website will be available at:
-
-`https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/`
-
-Replace the placeholders with your GitHub username and repository name.
-
 ## Project contents
 
 - `index.html` — responsive project website.
