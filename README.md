@@ -9,13 +9,13 @@ A portfolio project presenting a conceptual cybersecurity architecture assessmen
 
 ## Project contents
 
-- `index.html` — responsive project website.
-- `styles.css` — layout, typography, responsive styling and diagrams.
-- `script.js` — mobile navigation and risk-register filtering.
-- `docs/assessment-notes.md` — methodology, assumptions, risk-scoring notes and validation evidence.
-- `Data_Flow_Diagrams/Level_0.svg`
-- `Data_Flow_Diagrams/Level_1.svg`
-- `Risk_Register/Risk_Register.csv`
+- `index.html` — responsive project website presenting the Diia Digital Government Platform Security Architecture Assessment, including its scope, key findings, threat model and prioritized risks.
+- `styles.css` — website layout, typography, visual styling, responsive behavior and diagram presentation.
+- `script.js` — interactive mobile navigation and risk-register filtering functionality.
+- `docs/assessment-notes.md` — assessment methodology, architectural assumptions, risk-scoring criteria, limitations and validation evidence requirements.
+- `Data_Flow_Diagrams/Level_0.svg` — Level 0 data flow diagram showing the platform’s high-level context, external entities and principal interactions.
+- `Data_Flow_Diagrams/Level_1.svg` — Level 1 data flow diagram showing the platform’s main processes, data stores, integrations and trust boundaries in greater detail.
+- `Risk_Register/Risk_Register.csv` — downloadable, machine-readable register of eight prioritized architectural risks, including inherent and target residual ratings, proposed mitigation measures, suggested owners and validation evidence requirements.
   
 ## Key assessment outputs
 
